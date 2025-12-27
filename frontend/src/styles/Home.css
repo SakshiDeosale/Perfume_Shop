@@ -1,0 +1,39 @@
+.home {
+    text-align: center;
+    padding: 20px;
+  }
+  
+    .banner {
+      background: url("../Images/banner.png") center/cover no-repeat;
+      margin: 10px auto 20px;
+      height: 235px;
+      width: 80%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 10px;
+      position: relative;
+      z-index: 2;
+     /* Centers the banner horizontally */
+    }
+    
+    .banner:hover {
+      transform: scale(1.05); /* Slight zoom effect */
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Add shadow for depth */
+    }
+    
+  .loading,
+  .error {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d9534f;
+  }
+  
+  .product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+  }
+  

@@ -1,0 +1,14 @@
+#Frontend Setup Instructions
+
+Follow these steps to set up and run the frontend application:
+
+## 1. Install Dependencies
+Since the `node_modules` folder is not included, you need to install all required dependencies.  
+Open a terminal in the frontend project folder and run:
+
+install dependencies : npm install
+
+The backend server will run on `http://localhost:5000/`: nodemon server.js/npm start
+
+The frontend application will now run on `http://localhost:3000/`(in new Terminal): npm start
+

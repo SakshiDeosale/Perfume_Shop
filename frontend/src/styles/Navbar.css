@@ -1,0 +1,83 @@
+/* General Navbar Styles */
+.navbar {
+  position: sticky; /* Make the navbar stick to the top */
+  top: 0; /* Ensure it stays at the top */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #5D3F6B; /* Transparent effect */
+  backdrop-filter: blur(10px); /* Glassmorphism effect */
+  color: white;
+  padding: 15px 20px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease-in-out;
+  z-index: 1000; /* Keep navbar on top of other content */
+}
+
+/* Navbar hover effect */
+.navbar:hover {
+  background: rgb(181, 72, 90);
+}
+
+/* Navbar heading */
+.navbar h2 {
+  font-size: 1.5rem;
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #E1C5A4;
+  font-size: 18px;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Hover effect on links */
+.nav-links a:hover {
+  color: #f39c12; /* Gold color */
+}
+
+/* Mobile Menu */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .nav-links {
+      position: absolute;
+      top: 60px;
+      right: 0;
+      background: rgba(0, 0, 0, 0.8);
+      flex-direction: column;
+      width: 200px;
+      text-align: center;
+      padding: 15px 0;
+      display: none;
+  }
+
+  .nav-links.open {
+      display: flex;
+  }
+
+  .menu-toggle {
+      display: block;
+  }
+}

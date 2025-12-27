@@ -1,0 +1,21 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cinzel', serif;
+
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #333;
+
+
+}
+
+/* Home Page */
+.home {
+  text-align: center;
+  padding: 20px;
+}
